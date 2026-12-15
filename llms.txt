@@ -1,0 +1,19 @@
+# java-nightly-logistics-snapshot
+
+> A Java service that snapshots shipment events, proof-of-delivery keys, and exceptions into object storage.
+
+## What this repository proves
+
+User outcome: A small Java service showing a tested nightly logistics snapshot and a practical cutover path.
+Use case: nightly-logistics-snapshot
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.object.put`
+
+Infrai capabilities used: storage.bucket.create, storage.object.put
+Runnable entry points: see README.md
+Verification sources: `test/LogisticsSnapshotDecisionTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
